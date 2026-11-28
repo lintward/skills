@@ -1,0 +1,93 @@
+# Lintward free skills pack — manifest.
+# This repository is the source of truth for the free pack listed at
+# https://lintward.dev. MIT applies ONLY to these free skills.
+pack: lintward-free-pack
+pack_version: 0.1.0
+license: MIT
+site: https://lintward.dev
+repo: https://github.com/lintward/skills
+skills:
+  - name: python-injection-hygiene
+    group: security-hygiene
+    path: security-hygiene/python-injection-hygiene/SKILL.md
+    one_line: "Pass values as argv into Python; never splice into `python3 -c`."
+    version: 0.1.0
+    license: MIT
+  - name: security-audit-workflow
+    group: security-hygiene
+    path: security-hygiene/security-audit-workflow/SKILL.md
+    one_line: "End-to-end security audit: read-only, live evidence."
+    version: 0.1.0
+    license: MIT
+  - name: credential-handoff
+    group: security-hygiene
+    path: security-hygiene/credential-handoff/SKILL.md
+    one_line: "Structure-only checks when scripts touch secrets."
+    version: 0.1.0
+    license: MIT
+  - name: host-credential-types
+    group: security-hygiene
+    path: security-hygiene/host-credential-types/SKILL.md
+    one_line: "Token-type traps and paste discipline for host creds."
+    version: 0.1.0
+    license: MIT
+  - name: repeat-finding-root-cause
+    group: security-hygiene
+    path: security-hygiene/repeat-finding-root-cause/SKILL.md
+    one_line: "Same failure twice: stop patching the symptom."
+    version: 0.1.0
+    license: MIT
+  - name: security-findings-triage
+    group: security-hygiene
+    path: security-hygiene/security-findings-triage/SKILL.md
+    one_line: "Classify scanner findings; prove fixes by rescan."
+    version: 0.1.0
+    license: MIT
+  - name: done-means-live
+    group: done-means-live
+    path: done-means-live/done-means-live/SKILL.md
+    one_line: "Done means host-visible evidence, not sandbox files."
+    version: 0.1.0
+    license: MIT
+  - name: silent-write-relay-convention
+    group: done-means-live
+    path: done-means-live/silent-write-relay-convention/SKILL.md
+    one_line: "Write-then-verify deliverables; no silent writes."
+    version: 0.1.0
+    license: MIT
+  - name: artifact-byte-delivery
+    group: done-means-live
+    path: done-means-live/artifact-byte-delivery/SKILL.md
+    one_line: "Ship file bytes between seats; hash every hop."
+    version: 0.1.0
+    license: MIT
+  - name: completion-receipts
+    group: done-means-live
+    path: done-means-live/completion-receipts/SKILL.md
+    one_line: "Deliver bytes not paths; verify from another context."
+    version: 0.1.0
+    license: MIT
+  - name: qa-signoff
+    group: done-means-live
+    path: done-means-live/qa-signoff/SKILL.md
+    one_line: "Four-point QA checklist and verdict format."
+    version: 0.1.0
+    license: MIT
+  - name: task-pass-fail-check
+    group: done-means-live
+    path: done-means-live/task-pass-fail-check/SKILL.md
+    one_line: "Compact PASS/FAIL against acceptance criteria."
+    version: 0.1.0
+    license: MIT
+  - name: host-hardware-triage
+    group: host
+    path: host/host-hardware-triage/SKILL.md
+    one_line: "Diagnose PCI/USB/disk via sysfs from a sandbox."
+    version: 0.1.0
+    license: MIT
+  - name: network-audit
+    group: host
+    path: host/network-audit/SKILL.md
+    one_line: "Read-only audit of your own LAN only."
+    version: 0.1.0
+    license: MIT
